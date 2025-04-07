@@ -1,1 +1,5 @@
-Welcome to the Workshop-3 wiki!
+Este proyecto consiste en el diseño e implementación de un sistema automatizado para el monitoreo del nivel de líquido en un tanque, utilizando lógica Ladder bajo el estándar IEC 61131-3. La solución fue desarrollada en dos entornos: CODESYS, una plataforma profesional de automatización industrial, y OpenPLC, una alternativa de código abierto compatible con hardware como Arduino.
+
+El sistema identifica los niveles bajo, medio y alto del tanque a través de sensores digitales simulados por entradas, y activa salidas correspondientes a cada estado, incluyendo una alerta en caso de condiciones lógicas inválidas. Además de la simulación virtual, se construyó un prototipo físico funcional con componentes electrónicos, validando así el comportamiento lógico en un entorno real.
+
+Este proyecto combina herramientas de software, hardware embebido y buenas prácticas de automatización para representar un caso práctico de control de procesos aplicado a un entorno educativo o de prototipado.
