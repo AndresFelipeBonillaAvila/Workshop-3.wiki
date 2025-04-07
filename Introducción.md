@@ -1,4 +1,3 @@
-## Introducción
 
 Este proyecto implementa un sistema automatizado de monitoreo de niveles de tanque utilizando **controladores lógicos programables (PLC)** y el entorno de desarrollo **CODESYS**. El sistema permite detectar el nivel de líquido en un tanque a través de tres sensores digitales posicionados en diferentes alturas (`Nivel_Bajo`, `Nivel_Medio`, y `Nivel_Alto`), y representa visualmente el nivel en una interfaz HMI mediante la variable `Y_Rect`.
 
